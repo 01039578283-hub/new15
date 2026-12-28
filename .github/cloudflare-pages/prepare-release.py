@@ -158,7 +158,11 @@ def prepare(config, output, host, project):
             raise ValueError("Update the Cloudflare Bulk Redirects list before changing these redirect rules.")
         redirect_lines = []
     else:
-        redirect_lines, _ = redirects({**config, "host": host})
+        rules = list(config.get("redirects") or [])
+        # Older clients and crawlers request the conventional path directly.
+        if not (output / "favicon.ico").is_file() and (output / "assets/favicon.svg").is_file():
+            rules.append({"source": "/favicon.ico", "destination": "/assets/favicon.svg", "permanent": True})
+        redirect_lines, _ = redirects({**config, "host": host, "redirects": rules})
 
     header_blocks = headers(config, output)
     header_blocks.append(f"https://{project}.pages.dev/*\n  X-Robots-Tag: noindex")
