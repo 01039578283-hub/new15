@@ -82,7 +82,9 @@ def publish(output):
     from family_focus import Focus
     from place_guide import PlaceGuide
     places=PlaceGuide()
+    from local_study import LocalStudy
     config=Register()
+    study=LocalStudy(config.info,config.grades)
     focus=Focus()
     files=[output/'sitemap.xml',*sorted((output/'sitemaps').glob('*.xml'))]
     paths=set(config.info['routes'])
@@ -93,12 +95,14 @@ def publish(output):
         file=output/path.lstrip('/')/'index.html'
         raw=file.read_bytes().decode('utf8')
         revised,_=config.revise(path,raw)
-        file.write_bytes(places.apply(path,focus.apply(path,revised)).encode())
+        page=places.apply(path,focus.apply(path,revised))
+        file.write_bytes(study.apply(path,page).encode())
     for path in places.hubs:
         assert path in urls and path not in paths and path.startswith('/') and '..' not in path.split('/')
         file=output/path.lstrip('/')/'index.html'
         file.write_bytes(places.apply(path,file.read_bytes().decode('utf8')).encode())
     paths.update(places.hubs)
+    paths.update(study.directories(output,urls))
     for f in files:
         raw=f.read_bytes().decode('utf8')
         new=dates(raw,paths,'2026-12-28')
