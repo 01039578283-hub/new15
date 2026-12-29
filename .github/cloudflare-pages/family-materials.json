@@ -1,0 +1,389 @@
+{
+ "site": 15,
+ "updated": "2026-12-29",
+ "headline": "영어와 수학, 학년별 오답 확인",
+ "action": "학년별로 다시 풀기",
+ "address": {
+  "관평점": {
+   "street": "대전 유성구 관평2로 46 밸리타운 501",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/408"
+  },
+  "광장점": {
+   "street": "서울 광진구 광나루로 584 동서울빌딩 5",
+   "unit": "층",
+   "source": "https://www.wawacenter.com/center/344"
+  },
+  "금릉점": {
+   "street": "경기 파주시 금빛로 24-27 제일메디컬 502",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/369"
+  },
+  "논현점": {
+   "street": "인천 남동구 청능대로 559 2",
+   "unit": "층",
+   "source": "https://www.wawacenter.com/center/362"
+  },
+  "단구점": {
+   "street": "강원특별자치도 원주시 서원대로 406 리더스빌딩 402",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/284"
+  },
+  "당산점": {
+   "street": "서울 영등포구 당산로44길 3 삼성타운 504",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/375"
+  },
+  "도안점": {
+   "street": "대전 서구 동서대로 692 에프엠프라임 1차 501",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/414"
+  },
+  "동래점": {
+   "street": "부산광역시 동래구 온천동 충렬대로 129-1 한야빌딩 3",
+   "unit": "층",
+   "source": "https://www.wawacenter.com/center/326"
+  },
+  "목동점": {
+   "street": "서울 양천구 목동동로8길 23 메리트윈 3층 305",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/300"
+  },
+  "미사점": {
+   "street": "경기 하남시 미사강변대로 212 미사센트럴프라자 309",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/387"
+  },
+  "복대점": {
+   "street": "충북 청주시 흥덕구 진재로 37 3",
+   "unit": "층",
+   "source": "https://www.wawacenter.com/center/410"
+  },
+  "복산점": {
+   "street": "울산 중구 번영로 461 B2동 7",
+   "unit": "층",
+   "source": "https://www.wawacenter.com/center/379"
+  },
+  "사우점": {
+   "street": "경기 김포시 사우중로 77 삼정사이버프라자 304",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/386"
+  },
+  "송도점": {
+   "street": "인천 연수구 해돋이로 165 차오름프라자 302",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/363"
+  },
+  "송촌점": {
+   "street": "대전 대덕구 동춘당로94번길 11-7 4층 402",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/357"
+  },
+  "수완점": {
+   "street": "광주 광산구 임방울대로 310 아이비타워 406",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/339"
+  },
+  "신방화점": {
+   "street": "서울 강서구 방화대로 294 마곡더블유타워 505",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/396"
+  },
+  "신창점": {
+   "street": "광주 광산구 신창로 129 상민빌딩 302",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/370"
+  },
+  "오산대역점": {
+   "street": "경기 오산시 내삼미로 85 우정프라자 2",
+   "unit": "층",
+   "source": "https://www.wawacenter.com/center/403"
+  },
+  "옥계점": {
+   "street": "경북 구미시 산호대로31길 16 2",
+   "unit": "층",
+   "source": "https://www.wawacenter.com/center/378"
+  },
+  "원주시청점": {
+   "street": "강원특별자치도 원주시 시청로 22 2층 201",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/352"
+  },
+  "인천삼산점": {
+   "street": "인천 부평구 체육관로 32 하이존빌딩 8층 802",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/398"
+  },
+  "종암점": {
+   "street": "서울 성북구 종암로27길 13 도원프라자 501",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/374"
+  },
+  "지족점": {
+   "street": "대전 유성구 지족동 910-7번지 401",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/44"
+  },
+  "청라점": {
+   "street": "인천 서해구 중봉대로 588 청라센트럴프라자 609",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/371"
+  },
+  "침산점": {
+   "street": "대구 북구 침산남로 140 엠비프라자 901",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/366"
+  },
+  "탄현점": {
+   "street": "경기 고양시 일산서구 산현로17번길 23 은행프라자 4",
+   "unit": "층",
+   "source": "https://www.wawacenter.com/center/395"
+  },
+  "태평점": {
+   "street": "대전 중구 태평로 15 버드내마을아파트 상가 308",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/358"
+  },
+  "풍동점": {
+   "street": "경기 고양시 일산동구 숲속마을로 44 미래타워 6",
+   "unit": "층",
+   "source": "https://www.wawacenter.com/center/359"
+  },
+  "화명점": {
+   "street": "부산 북구 금곡대로285번길 19 리버사이드빌딩 504",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/430"
+  },
+  "교하점": {
+   "street": "경기 파주시 청석로 272 센타프라자1 제8층 제803",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/499"
+  },
+  "금천점": {
+   "street": "서울 금천구 금하로 763 벽산아파트 제중심상가동 3층 306-2,307,308",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/365"
+  },
+  "대구장기점": {
+   "street": "대구 달서구 장기로 252 장기협성휴포레 2층 209,210",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/407"
+  },
+  "반석점": {
+   "street": "대전 유성구 지족로 282 코오롱타워2 303,304",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/376"
+  },
+  "옥길점": {
+   "street": "경기 부천시 소사구 옥길로 116 퀸즈파크 A동 7층 718호~719",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/413"
+  },
+  "후곡점": {
+   "street": "경기 고양시 일산서구 일산로 511 태성상가 2층 201,202",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/409"
+  },
+  "후평점": {
+   "street": "강원특별자치도 춘천시 춘천로 316 춘천더샵아파트상가2동 304.305",
+   "unit": "호",
+   "source": "https://www.wawacenter.com/center/368"
+  }
+ },
+ "practice": {
+  "초등 영어": [
+   "소리와 뜻을 나눠 보기",
+   "교과서에서 아는 그림을 가리고 낱말만 읽어 보세요. 소리 내어 읽힌 낱말과 뜻을 말할 수 있는 낱말에 각각 표시하면 다음에 할 연습이 달라집니다."
+  ],
+  "초등 수학": [
+   "문장제에서 식까지",
+   "한 봉지에 4개씩 3봉지가 있다고 해 보세요. 그림에 3묶음과 묶음당 4개가 모두 보이면 4×3의 두 수를 각각 짚어 보세요."
+  ],
+  "중등 영어": [
+   "영작을 고칠 때",
+   "She walks to school.에서 주어를 They로 바꿔 보세요. They walk to school.과 비교하며 주어가 바뀌면 동사의 어느 부분이 달라지는지 표시하세요."
+  ],
+  "중등 수학": [
+   "정답을 대입해 검토하기",
+   "3(x−2)=12에 x=6을 넣고 괄호 안을 먼저 계산해 보세요. 예상한 값이 나오지 않으면 괄호를 풀어 쓴 첫 줄부터 다시 읽어 보세요."
+  ],
+  "고등 영어": [
+   "오답 선지 분석",
+   "지문의 일부 학생을 뜻하는 표현이 선택지에서는 모든 학생으로 바뀌지 않았나요? 주어, 범위, 정도를 나타낸 말을 각각 찾아 지문과 비교하세요."
+  ],
+  "고등 수학": [
+   "조건을 빠뜨리지 않으려면",
+   "x²=9에서 가능한 값 두 개를 먼저 적으세요. x가 음수라는 조건을 더하면 왜 −3만 남는지 한 줄로 설명해 보세요."
+  ],
+  "수학": [
+   "고친 뒤 한 줄 설명",
+   "틀린 줄 옆에 계산 순서를 놓쳤는지, 문제에서 구할 대상을 놓쳤는지 적어 보세요. 다음에 풀 문제를 고를 때는 그 이유가 같은 문제끼리 묶어 보세요."
+  ],
+  "영어": [
+   "두 번 읽고 비교하기",
+   "지문을 처음 읽을 때 모르는 표현에 동그라미를 치고 뜻을 확인한 뒤 다시 읽어 보세요. 그래도 해석이 막힌 문장은 주어와 동사 사이를 나눠 보세요."
+  ]
+ },
+ "reading": [
+  [
+   "/학습가이드/vocabulary/",
+   "/학습가이드/phonics-reading/",
+   "영어 읽기 기초, 글자·소리·짧은 문장 연결하기"
+  ],
+  [
+   "/학습가이드/phonics-reading/",
+   "/학습가이드/vocabulary/",
+   "영어 단어, 뜻 한 개에서 문장 속 쓰임으로 넓히기"
+  ],
+  [
+   "/학습가이드/english-review/",
+   "/학습가이드/english-listening/",
+   "영어 듣기, 못 들은 소리와 이해 못 한 뜻 나누기"
+  ],
+  [
+   "/학습가이드/english-listening/",
+   "/학습가이드/english-review/",
+   "영어 복습, 기억·해석·새 문장 적용을 구분하기"
+  ],
+  [
+   "/학습가이드/planner/",
+   "/교육정보/personal-study-rhythm/",
+   "나에게 맞는 공부 리듬, 취향보다 실행 기록으로 찾기"
+  ],
+  [
+   "/교육정보/personal-study-rhythm/",
+   "/학습가이드/planner/",
+   "학습 플래너, 과목 이름 대신 끝낼 행동 적기"
+  ],
+  [
+   "/학습가이드/procrastination/",
+   "/교육정보/second-semester-motivation/",
+   "2학기 공부 동기 유지하기: 작은 결과를 다음 과제로 잇기"
+  ],
+  [
+   "/교육정보/second-semester-motivation/",
+   "/학습가이드/procrastination/",
+   "공부 시작이 어려울 때, 준비·난도·분량부터 나누기"
+  ],
+  [
+   "/학습가이드/spaced-review/",
+   "/교육정보/weekend-study-review/",
+   "토요일 학습 점검: 다음 주를 가볍게 만드는 플래너 질문"
+  ],
+  [
+   "/교육정보/weekend-study-review/",
+   "/학습가이드/spaced-review/",
+   "복습 간격, 고정 날짜보다 다시 확인한 결과로 조정하기"
+  ],
+  [
+   "/학습가이드/homework/",
+   "/교육정보/self-study-after-class/",
+   "학원 수업 밖 자습, 질문과 확인으로 채우는 시간"
+  ],
+  [
+   "/교육정보/self-study-after-class/",
+   "/학습가이드/homework/",
+   "숙제가 계속 남을 때, 양과 난도와 확인 방법 함께 보기"
+  ],
+  [
+   "/학습가이드/exam-last-week/",
+   "/교육정보/exam-day-condition/",
+   "기말고사 당일 준비: 수면·준비물·시험 중 점검"
+  ],
+  [
+   "/교육정보/exam-day-condition/",
+   "/학습가이드/exam-last-week/",
+   "시험 마지막 주, 반복 오류와 준비물까지 좁혀 확인하기"
+  ],
+  [
+   "/학습가이드/elementary-study/",
+   "/교육정보/morning-study-trial/",
+   "아침 공부 습관, 3주 시도로 나에게 맞는지 확인하기"
+  ],
+  [
+   "/교육정보/morning-study-trial/",
+   "/학습가이드/elementary-study/",
+   "초등 공부 습관, 혼자 시작하고 마무리하는 범위 넓히기"
+  ],
+  [
+   "/학습가이드/exam-plan/",
+   "/교육정보/last-week-exam/",
+   "시험 직전 일주일, 새 진도보다 남은 질문 정리하기"
+  ],
+  [
+   "/교육정보/last-week-exam/",
+   "/학습가이드/exam-plan/",
+   "시험 준비, 범위 확인부터 재확인까지 네 단계로 계획하기"
+  ],
+  [
+   "/학습가이드/middle-transition/",
+   "/교육정보/middle-exam-difficulty/",
+   "중학교 기말고사 난이도, 예측보다 학교 자료로 대비하기"
+  ],
+  [
+   "/교육정보/middle-exam-difficulty/",
+   "/학습가이드/middle-transition/",
+   "예비 중학생, 선행보다 과목별 준비와 질문 습관 점검하기"
+  ],
+  [
+   "/학습가이드/vacation-plan/",
+   "/교육정보/semester-plan-small/",
+   "새학기 공부 계획이 막막할 때, 첫 주의 작은 과제부터"
+  ],
+  [
+   "/교육정보/semester-plan-small/",
+   "/학습가이드/vacation-plan/",
+   "방학 공부, 남은 질문 하나를 줄이는 계획부터 세우기"
+  ],
+  [
+   "/학습가이드/first-consultation/",
+   "/교육정보/program-comparison/",
+   "학습센터 프로그램 비교, 이름보다 필요한 도움 확인하기"
+  ],
+  [
+   "/교육정보/program-comparison/",
+   "/학습가이드/first-consultation/",
+   "학습 상담 준비, 최근 자료와 확인할 조건 한 장에 모으기"
+  ],
+  [
+   "/학습가이드/parent-progress/",
+   "/교육정보/early-semester-signals/",
+   "개학 초반 학습 격차, 날짜보다 어려움의 신호 살피기"
+  ],
+  [
+   "/교육정보/early-semester-signals/",
+   "/학습가이드/parent-progress/",
+   "학습 변화 확인, 점수와 독립 수행 기록을 함께 보기"
+  ],
+  [
+   "/학습가이드/high-english/",
+   "/교육정보/수능-시간배분-연습기록/",
+   "수능 시간 관리: 모의 연습에서 멈춘 구간과 검토 시간 기록하기"
+  ],
+  [
+   "/교육정보/수능-시간배분-연습기록/",
+   "/학습가이드/high-english/",
+   "고등 영어 독해, 문장 이해와 문단 판단을 따로 점검하기"
+  ],
+  [
+   "/학습가이드/learning-question/",
+   "/교육정보/그룹스터디-역할과-개인점검/",
+   "그룹 스터디 방법: 역할을 돌리고 각자의 이해까지 확인하기"
+  ],
+  [
+   "/교육정보/그룹스터디-역할과-개인점검/",
+   "/학습가이드/learning-question/",
+   "질문 만들기, 이해한 줄과 막힌 줄을 함께 가져가기"
+  ],
+  [
+   "/학습가이드/high-transition/",
+   "/교육정보/수능이후-학년별-학습정리/",
+   "수능 이후 학습 정리: 고3과 중·고1·고2의 다음 과제 구분하기"
+  ],
+  [
+   "/교육정보/수능이후-학년별-학습정리/",
+   "/학습가이드/high-transition/",
+   "예비 고등학생, 교과 준비와 학교 안내를 함께 읽기"
+  ]
+ ]
+}
