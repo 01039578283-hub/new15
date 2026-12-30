@@ -219,6 +219,8 @@ def main():
     publish_grades(output)
     from family_paths import publish as publish_parent_paths
     publish_parent_paths(output)
+    from local_questions import publish as publish_reading
+    publish_reading(output)
     print(f"Verified {urls:,} sitemap URLs and {len(assets):,} release files.")
 
 
